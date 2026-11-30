@@ -1,320 +1,30 @@
 [
   {
-    "tx_id": "T0017875",
-    "orig": "R005_loop0",
-    "dest": "R005_loop1",
-    "amount": 5462.27,
+    "tx_id": "T0015610",
+    "orig": "R013_hop1",
+    "dest": "R013_hop2",
+    "amount": 32800.27,
     "tx_type": "TRANSFER",
     "risk_score": 1.0,
     "is_fraud_ground_truth": 1,
-    "ring_id": "005",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "amount",
-        "shap_value": 3.8878
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.8857
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.8298
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.213
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016571",
-    "orig": "R002_loop0",
-    "dest": "R002_loop1",
-    "amount": 5160.24,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.8207
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.6336
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.5567
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.4118
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017069",
-    "orig": "R002_loop0",
-    "dest": "R002_loop1",
-    "amount": 7137.04,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 4.1713
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.9263
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.4057
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.0936
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016822",
-    "orig": "R002_loop0",
-    "dest": "R002_loop1",
-    "amount": 5164.34,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.9971
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.6965
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.5955
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.3101
-      }
-    ]
-  },
-  {
-    "tx_id": "T0015895",
-    "orig": "R005_loop1",
-    "dest": "R005_loop2",
-    "amount": 5202.1,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "005",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.96
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.7601
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.6812
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.061
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016252",
-    "orig": "R004_hop2",
-    "dest": "R004_hop3",
-    "amount": 35985.14,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "004",
+    "ring_id": "013",
     "typology": "layering",
     "top_factors": [
       {
         "feature": "amount",
-        "shap_value": 5.6848
+        "shap_value": 5.9475
       },
       {
         "feature": "dest_tx_count_prior",
-        "shap_value": 3.2959
+        "shap_value": 3.191
       },
       {
         "feature": "pair_prior_count",
-        "shap_value": 2.5014
+        "shap_value": 2.9174
       },
       {
         "feature": "near_threshold",
-        "shap_value": 0.8997
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016870",
-    "orig": "R017_loop0",
-    "dest": "R017_loop1",
-    "amount": 5385.48,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "017",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.7928
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.7418
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.541
-      },
-      {
-        "feature": "near_threshold",
-        "shap_value": 0.8275
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016446",
-    "orig": "R002_loop0",
-    "dest": "R002_loop1",
-    "amount": 3380.04,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.8229
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.2664
-      },
-      {
-        "feature": "amount",
-        "shap_value": 2.8619
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.6096
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017233",
-    "orig": "R017_loop0",
-    "dest": "R017_loop1",
-    "amount": 6289.91,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "017",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.7241
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.6485
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.4459
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.2117
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016382",
-    "orig": "R002_loop0",
-    "dest": "R002_loop1",
-    "amount": 4458.85,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.7987
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.6149
-      },
-      {
-        "feature": "amount",
-        "shap_value": 2.8195
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.1615
-      }
-    ]
-  },
-  {
-    "tx_id": "T0015756",
-    "orig": "R005_loop0",
-    "dest": "R005_loop1",
-    "amount": 5184.55,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "005",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 4.3628
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.896
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 1.6413
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.4087
+        "shap_value": 0.9637
       }
     ]
   },
@@ -330,57 +40,28 @@
     "typology": "round_trip",
     "top_factors": [
       {
+        "feature": "amount",
+        "shap_value": 3.7097
+      },
+      {
         "feature": "pair_prior_count",
-        "shap_value": 4.1471
+        "shap_value": 3.5567
       },
       {
         "feature": "dest_tx_count_prior",
-        "shap_value": 3.9236
+        "shap_value": 2.018
       },
       {
-        "feature": "amount",
-        "shap_value": 3.0968
-      },
-      {
-        "feature": "near_threshold",
-        "shap_value": 0.8261
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.18
       }
     ]
   },
   {
-    "tx_id": "T0016108",
-    "orig": "R002_loop0",
-    "dest": "R002_loop1",
-    "amount": 5062.95,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 4.1712
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.8259
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 1.1842
-      },
-      {
-        "feature": "near_threshold",
-        "shap_value": 1.111
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017417",
-    "orig": "R005_loop3",
-    "dest": "R005_loop0",
-    "amount": 7236.15,
+    "tx_id": "T0018003",
+    "orig": "R005_loop1",
+    "dest": "R005_loop2",
+    "amount": 5442.63,
     "tx_type": "TRANSFER",
     "risk_score": 1.0,
     "is_fraud_ground_truth": 1,
@@ -388,281 +69,20 @@
     "typology": "round_trip",
     "top_factors": [
       {
-        "feature": "pair_prior_count",
-        "shap_value": 4.1026
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.4701
-      },
-      {
         "feature": "amount",
-        "shap_value": 3.0897
-      },
-      {
-        "feature": "near_threshold",
-        "shap_value": 0.8075
-      }
-    ]
-  },
-  {
-    "tx_id": "T0015685",
-    "orig": "R013_hop2",
-    "dest": "R013_hop3",
-    "amount": 31026.82,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "013",
-    "typology": "layering",
-    "top_factors": [
-      {
-        "feature": "amount",
-        "shap_value": 6.0079
+        "shap_value": 3.717
       },
       {
         "feature": "pair_prior_count",
-        "shap_value": 3.6777
+        "shap_value": 3.4202
       },
       {
         "feature": "dest_tx_count_prior",
-        "shap_value": 1.3057
-      },
-      {
-        "feature": "hour_of_day",
-        "shap_value": -0.9442
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016607",
-    "orig": "R002_loop1",
-    "dest": "R002_loop2",
-    "amount": 5310.59,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.5855
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.5321
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.0772
+        "shap_value": 2.7324
       },
       {
         "feature": "orig_tx_count_prior",
-        "shap_value": 1.0803
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017547",
-    "orig": "R017_loop0",
-    "dest": "R017_loop1",
-    "amount": 6243.02,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "017",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.7561
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.5939
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.4799
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.1689
-      }
-    ]
-  },
-  {
-    "tx_id": "T0014390",
-    "orig": "R011_loop2",
-    "dest": "R011_loop0",
-    "amount": 6231.03,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "011",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 4.3871
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.7801
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.4688
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 1.1297
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017256",
-    "orig": "R017_loop1",
-    "dest": "R017_loop2",
-    "amount": 6439.99,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "017",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.9051
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.4269
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.281
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.2661
-      }
-    ]
-  },
-  {
-    "tx_id": "T0016984",
-    "orig": "R002_loop2",
-    "dest": "R002_loop0",
-    "amount": 5281.3,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "002",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.8356
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.7171
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.3039
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 0.9634
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017347",
-    "orig": "R017_loop0",
-    "dest": "R017_loop1",
-    "amount": 5710.35,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "017",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.6604
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.4758
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.4603
-      },
-      {
-        "feature": "orig_tx_count_prior",
-        "shap_value": 1.3651
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017367",
-    "orig": "R005_loop2",
-    "dest": "R005_loop3",
-    "amount": 7241.07,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "005",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 4.0737
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.9834
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.1884
-      },
-      {
-        "feature": "orig_fanout_prior",
-        "shap_value": -0.8871
-      }
-    ]
-  },
-  {
-    "tx_id": "T0018160",
-    "orig": "R017_loop1",
-    "dest": "R017_loop2",
-    "amount": 7234.51,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "017",
-    "typology": "round_trip",
-    "top_factors": [
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 4.23
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.9955
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.3618
-      },
-      {
-        "feature": "orig_fanout_prior",
-        "shap_value": -0.9432
+        "shap_value": 1.2065
       }
     ]
   },
@@ -679,19 +99,657 @@
     "top_factors": [
       {
         "feature": "pair_prior_count",
-        "shap_value": 4.6309
+        "shap_value": 3.8042
       },
       {
         "feature": "amount",
-        "shap_value": 3.3542
+        "shap_value": 3.3738
       },
       {
         "feature": "dest_tx_count_prior",
-        "shap_value": 2.1437
+        "shap_value": 3.2282
       },
       {
-        "feature": "orig_fanout_prior",
-        "shap_value": -0.9619
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.5397
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017069",
+    "orig": "R002_loop0",
+    "dest": "R002_loop1",
+    "amount": 7137.04,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.6213
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.5809
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.3269
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.2737
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017875",
+    "orig": "R005_loop0",
+    "dest": "R005_loop1",
+    "amount": 5462.27,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "005",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.9641
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.4983
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4021
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.7348
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017122",
+    "orig": "R002_loop2",
+    "dest": "R002_loop0",
+    "amount": 7087.89,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 4.7454
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.4985
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.3422
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.8168
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017256",
+    "orig": "R017_loop1",
+    "dest": "R017_loop2",
+    "amount": 6439.99,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.8399
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.5123
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.3193
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.6501
+      }
+    ]
+  },
+  {
+    "tx_id": "T0015685",
+    "orig": "R013_hop2",
+    "dest": "R013_hop3",
+    "amount": 31026.82,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "013",
+    "typology": "layering",
+    "top_factors": [
+      {
+        "feature": "amount",
+        "shap_value": 5.7491
+      },
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.8191
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 1.4043
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.2591
+      }
+    ]
+  },
+  {
+    "tx_id": "T0016571",
+    "orig": "R002_loop0",
+    "dest": "R002_loop1",
+    "amount": 5160.24,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.6656
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4358
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.0802
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.3314
+      }
+    ]
+  },
+  {
+    "tx_id": "T0014390",
+    "orig": "R011_loop2",
+    "dest": "R011_loop0",
+    "amount": 6231.03,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "011",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 4.0164
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4646
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.2652
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.8058
+      }
+    ]
+  },
+  {
+    "tx_id": "T0016627",
+    "orig": "R002_loop2",
+    "dest": "R002_loop0",
+    "amount": 5344.8,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.8907
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.5932
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.3192
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.6685
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017233",
+    "orig": "R017_loop0",
+    "dest": "R017_loop1",
+    "amount": 6289.91,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.9953
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4157
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.3975
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.7348
+      }
+    ]
+  },
+  {
+    "tx_id": "T0015756",
+    "orig": "R005_loop0",
+    "dest": "R005_loop1",
+    "amount": 5184.55,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "005",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.761
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.3302
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.3236
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.6678
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017362",
+    "orig": "R017_loop1",
+    "dest": "R017_loop2",
+    "amount": 5575.74,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.6681
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.5833
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4128
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.5277
+      }
+    ]
+  },
+  {
+    "tx_id": "T0018318",
+    "orig": "R017_loop3",
+    "dest": "R017_loop0",
+    "amount": 7439.82,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 4.002
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.6818
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4157
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.3622
+      }
+    ]
+  },
+  {
+    "tx_id": "T0016822",
+    "orig": "R002_loop0",
+    "dest": "R002_loop1",
+    "amount": 5164.34,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.4586
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4451
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 2.8867
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.1964
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017547",
+    "orig": "R017_loop0",
+    "dest": "R017_loop1",
+    "amount": 6243.02,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.7602
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.5465
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.386
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.4983
+      }
+    ]
+  },
+  {
+    "tx_id": "T0018160",
+    "orig": "R017_loop1",
+    "dest": "R017_loop2",
+    "amount": 7234.51,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.5164
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.4842
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4105
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.4054
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017017",
+    "orig": "R017_loop1",
+    "dest": "R017_loop2",
+    "amount": 5524.02,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "amount",
+        "shap_value": 3.4914
+      },
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.4853
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.116
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.157
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017347",
+    "orig": "R017_loop0",
+    "dest": "R017_loop1",
+    "amount": 5710.35,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.9147
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.6048
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.3437
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.6478
+      }
+    ]
+  },
+  {
+    "tx_id": "T0016984",
+    "orig": "R002_loop2",
+    "dest": "R002_loop0",
+    "amount": 5281.3,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.8792
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.7623
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.394
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.5215
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017895",
+    "orig": "R017_loop3",
+    "dest": "R017_loop0",
+    "amount": 6083.72,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.9113
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.4586
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.4417
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.5498
+      }
+    ]
+  },
+  {
+    "tx_id": "T0016567",
+    "orig": "R002_loop2",
+    "dest": "R002_loop0",
+    "amount": 4543.89,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 4.0695
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.4517
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.0051
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.7539
+      }
+    ]
+  },
+  {
+    "tx_id": "T0016446",
+    "orig": "R002_loop0",
+    "dest": "R002_loop1",
+    "amount": 3380.04,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.9986
+      },
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.0779
+      },
+      {
+        "feature": "amount",
+        "shap_value": 2.6112
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.7161
+      }
+    ]
+  },
+  {
+    "tx_id": "T0016108",
+    "orig": "R002_loop0",
+    "dest": "R002_loop1",
+    "amount": 5062.95,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "002",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "amount",
+        "shap_value": 3.6748
+      },
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.602
+      },
+      {
+        "feature": "near_threshold",
+        "shap_value": 1.2318
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.1927
       }
     ]
   },
@@ -707,20 +765,49 @@
     "typology": "round_trip",
     "top_factors": [
       {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 4.2729
+        "feature": "pair_prior_count",
+        "shap_value": 3.9241
       },
       {
-        "feature": "pair_prior_count",
-        "shap_value": 4.1205
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.3926
       },
       {
         "feature": "amount",
-        "shap_value": 3.3337
+        "shap_value": 3.3171
       },
       {
-        "feature": "orig_fanout_prior",
-        "shap_value": -0.9764
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.2618
+      }
+    ]
+  },
+  {
+    "tx_id": "T0017630",
+    "orig": "R017_loop1",
+    "dest": "R017_loop2",
+    "amount": 6281.35,
+    "tx_type": "TRANSFER",
+    "risk_score": 1.0,
+    "is_fraud_ground_truth": 1,
+    "ring_id": "017",
+    "typology": "round_trip",
+    "top_factors": [
+      {
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.6479
+      },
+      {
+        "feature": "pair_prior_count",
+        "shap_value": 3.5876
+      },
+      {
+        "feature": "amount",
+        "shap_value": 3.5114
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.4943
       }
     ]
   },
@@ -737,135 +824,48 @@
     "top_factors": [
       {
         "feature": "pair_prior_count",
-        "shap_value": 3.9581
-      },
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 3.6685
+        "shap_value": 4.0329
       },
       {
         "feature": "amount",
-        "shap_value": 3.3852
+        "shap_value": 3.3901
       },
       {
-        "feature": "near_threshold",
-        "shap_value": 0.8829
+        "feature": "dest_tx_count_prior",
+        "shap_value": 3.2847
+      },
+      {
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.5698
       }
     ]
   },
   {
-    "tx_id": "T0018278",
-    "orig": "R006_smurf3",
-    "dest": "R006_collector",
-    "amount": 8388.26,
+    "tx_id": "T0017367",
+    "orig": "R005_loop2",
+    "dest": "R005_loop3",
+    "amount": 7241.07,
     "tx_type": "TRANSFER",
     "risk_score": 1.0,
     "is_fraud_ground_truth": 1,
-    "ring_id": "006",
-    "typology": "smurfing",
+    "ring_id": "005",
+    "typology": "round_trip",
     "top_factors": [
       {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 5.0383
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.7597
-      },
-      {
         "feature": "pair_prior_count",
-        "shap_value": 3.0404
-      },
-      {
-        "feature": "time_since_orig_last",
-        "shap_value": 0.8168
-      }
-    ]
-  },
-  {
-    "tx_id": "T0018688",
-    "orig": "R006_smurf0",
-    "dest": "R006_collector",
-    "amount": 9269.97,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "006",
-    "typology": "smurfing",
-    "top_factors": [
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 4.973
-      },
-      {
-        "feature": "amount",
-        "shap_value": 3.4981
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 3.0647
-      },
-      {
-        "feature": "time_since_orig_last",
-        "shap_value": 0.9522
-      }
-    ]
-  },
-  {
-    "tx_id": "T0015574",
-    "orig": "R004_hop2",
-    "dest": "R004_hop3",
-    "amount": 36206.4,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "004",
-    "typology": "layering",
-    "top_factors": [
-      {
-        "feature": "amount",
-        "shap_value": 5.8266
-      },
-      {
-        "feature": "pair_prior_count",
-        "shap_value": 2.8894
+        "shap_value": 3.9855
       },
       {
         "feature": "dest_tx_count_prior",
-        "shap_value": 1.6612
-      },
-      {
-        "feature": "near_threshold",
-        "shap_value": 0.8195
-      }
-    ]
-  },
-  {
-    "tx_id": "T0017082",
-    "orig": "R018_smurf0",
-    "dest": "R018_collector",
-    "amount": 8779.49,
-    "tx_type": "TRANSFER",
-    "risk_score": 1.0,
-    "is_fraud_ground_truth": 1,
-    "ring_id": "018",
-    "typology": "smurfing",
-    "top_factors": [
-      {
-        "feature": "dest_tx_count_prior",
-        "shap_value": 5.0832
+        "shap_value": 3.3586
       },
       {
         "feature": "amount",
-        "shap_value": 3.7394
+        "shap_value": 3.2388
       },
       {
-        "feature": "pair_prior_count",
-        "shap_value": 3.0734
-      },
-      {
-        "feature": "time_since_orig_last",
-        "shap_value": 0.9194
+        "feature": "orig_tx_count_prior",
+        "shap_value": 1.3123
       }
     ]
   }
